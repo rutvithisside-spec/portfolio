@@ -21,3 +21,5 @@ str(100)
 #loops
 #fuctions
 #recursion
+"""this is a multi line comment
+that stays :) """ 
